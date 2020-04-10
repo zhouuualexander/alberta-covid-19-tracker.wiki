@@ -1,1 +1,1 @@
-![](111)
+![Dashboard Story Boarding](https://github.com/zhouuualexander/alberta-covid-19-tracker/blob/master/Docs/Dashboard%402x.png)
