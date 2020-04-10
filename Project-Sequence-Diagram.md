@@ -1,1 +1,1 @@
-![](11)
+![Sequence Diagram](https://github.com/zhouuualexander/alberta-covid-19-tracker/blob/master/Docs/Basic%20Sequence%20Diagram.png)
