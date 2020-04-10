@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/zhouuualexander/alberta-covid-19-tracker/blob/master/Docs/_Entity%20Relationship%20Diagram%20Example%20(UML%20Notation).png)
