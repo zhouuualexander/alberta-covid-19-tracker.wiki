@@ -1,0 +1,1 @@
+![Use Case Diagram](https://github.com/zhouuualexander/alberta-covid-19-tracker/blob/master/Docs/Dashboard%20Use%20Case%20Diagram.png)
